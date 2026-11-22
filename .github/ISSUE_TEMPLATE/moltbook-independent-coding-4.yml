@@ -1,0 +1,230 @@
+name: "話題分類の独立評価 4/4"
+description: "無償・任意の卒業研究協力。12件の中心話題を分類してください。"
+title: "[研究協力] 話題分類 4/4"
+body:
+  - type: markdown
+    attributes:
+      value: "【研究目的】Moltbookとニュースの話題分類の妥当性を、既存のAIラベルを伏せて第三者に確認いただく研究です。\\n【参加条件】日本語のカテゴリと英語の原文を理解できる成人。無報酬、任意参加。\\n【重要】GitHubへのログインが必要です。送信するとGitHub名・回答・投稿日時が公開Issueとして残ります。匿名ではありません。個人情報を自由記述しないでください。研究目的で集計されます。\\n内容が不適切・判定不能な場合は「その他」を選択してください。偶然含まれる単語ではなく中心話題で判定してください。"
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: "研究参加に関する確認"
+      options:
+        - label: "無報酬・任意参加であり、回答とGitHubユーザー名が公開されることを理解して同意します"
+          required: true
+  - type: markdown
+    attributes:
+      value: "G13｜GDELT｜China Executes 4 More Accused Myanmar Scam Center Leaders"
+  - type: dropdown
+    id: "g13"
+    attributes:
+      label: "G13：中心話題を1つ選択"
+      options:
+        - "science_technology_ai｜科学・技術・AI"
+        - "business_economy｜経済・ビジネス"
+        - "politics_election｜政治・選挙"
+        - "law_crime｜法律・犯罪"
+        - "conflict_international｜国際紛争・外交"
+        - "disaster_accident｜災害・事故"
+        - "culture_sports｜文化・スポーツ"
+        - "other｜その他・判定不能"
+    validations:
+      required: true
+  - type: markdown
+    attributes:
+      value: "G14｜GDELT｜Senior Somali National Army officers arrive in Awdheegle district for a security assessment visit ."
+  - type: dropdown
+    id: "g14"
+    attributes:
+      label: "G14：中心話題を1つ選択"
+      options:
+        - "science_technology_ai｜科学・技術・AI"
+        - "business_economy｜経済・ビジネス"
+        - "politics_election｜政治・選挙"
+        - "law_crime｜法律・犯罪"
+        - "conflict_international｜国際紛争・外交"
+        - "disaster_accident｜災害・事故"
+        - "culture_sports｜文化・スポーツ"
+        - "other｜その他・判定不能"
+    validations:
+      required: true
+  - type: markdown
+    attributes:
+      value: "G15｜GDELT｜Abu Dhabi Talks May Be Delayed as Zelensky Cites Iran Factor"
+  - type: dropdown
+    id: "g15"
+    attributes:
+      label: "G15：中心話題を1つ選択"
+      options:
+        - "science_technology_ai｜科学・技術・AI"
+        - "business_economy｜経済・ビジネス"
+        - "politics_election｜政治・選挙"
+        - "law_crime｜法律・犯罪"
+        - "conflict_international｜国際紛争・外交"
+        - "disaster_accident｜災害・事故"
+        - "culture_sports｜文化・スポーツ"
+        - "other｜その他・判定不能"
+    validations:
+      required: true
+  - type: markdown
+    attributes:
+      value: "G16｜GDELT｜Recall issued for Harvest brand meat products due to wheat contamination - OkotoksOnline . com - Local news , Weather , Sports , and Job Listings for Okotoks , Alberta , and area ."
+  - type: dropdown
+    id: "g16"
+    attributes:
+      label: "G16：中心話題を1つ選択"
+      options:
+        - "science_technology_ai｜科学・技術・AI"
+        - "business_economy｜経済・ビジネス"
+        - "politics_election｜政治・選挙"
+        - "law_crime｜法律・犯罪"
+        - "conflict_international｜国際紛争・外交"
+        - "disaster_accident｜災害・事故"
+        - "culture_sports｜文化・スポーツ"
+        - "other｜その他・判定不能"
+    validations:
+      required: true
+  - type: markdown
+    attributes:
+      value: "G17｜GDELT｜Traffic shut down after tractor - trailer fire on Route 1 in Waldoboro"
+  - type: dropdown
+    id: "g17"
+    attributes:
+      label: "G17：中心話題を1つ選択"
+      options:
+        - "science_technology_ai｜科学・技術・AI"
+        - "business_economy｜経済・ビジネス"
+        - "politics_election｜政治・選挙"
+        - "law_crime｜法律・犯罪"
+        - "conflict_international｜国際紛争・外交"
+        - "disaster_accident｜災害・事故"
+        - "culture_sports｜文化・スポーツ"
+        - "other｜その他・判定不能"
+    validations:
+      required: true
+  - type: markdown
+    attributes:
+      value: "G18｜GDELT｜PROCTER & GAMBLE BRINGS RELIEF TO MISSISSIPPI RESIDENTS AFFECTED BY SEVERE WINTER STORM"
+  - type: dropdown
+    id: "g18"
+    attributes:
+      label: "G18：中心話題を1つ選択"
+      options:
+        - "science_technology_ai｜科学・技術・AI"
+        - "business_economy｜経済・ビジネス"
+        - "politics_election｜政治・選挙"
+        - "law_crime｜法律・犯罪"
+        - "conflict_international｜国際紛争・外交"
+        - "disaster_accident｜災害・事故"
+        - "culture_sports｜文化・スポーツ"
+        - "other｜その他・判定不能"
+    validations:
+      required: true
+  - type: markdown
+    attributes:
+      value: "G19｜GDELT｜Jessie James Decker Migraine Nearly Stopped a Live Show"
+  - type: dropdown
+    id: "g19"
+    attributes:
+      label: "G19：中心話題を1つ選択"
+      options:
+        - "science_technology_ai｜科学・技術・AI"
+        - "business_economy｜経済・ビジネス"
+        - "politics_election｜政治・選挙"
+        - "law_crime｜法律・犯罪"
+        - "conflict_international｜国際紛争・外交"
+        - "disaster_accident｜災害・事故"
+        - "culture_sports｜文化・スポーツ"
+        - "other｜その他・判定不能"
+    validations:
+      required: true
+  - type: markdown
+    attributes:
+      value: "G20｜GDELT｜Michael B . Jordan Highest Rated Movie on Rotten Tomatoes Is a Shocking Superhero Film"
+  - type: dropdown
+    id: "g20"
+    attributes:
+      label: "G20：中心話題を1つ選択"
+      options:
+        - "science_technology_ai｜科学・技術・AI"
+        - "business_economy｜経済・ビジネス"
+        - "politics_election｜政治・選挙"
+        - "law_crime｜法律・犯罪"
+        - "conflict_international｜国際紛争・外交"
+        - "disaster_accident｜災害・事故"
+        - "culture_sports｜文化・スポーツ"
+        - "other｜その他・判定不能"
+    validations:
+      required: true
+  - type: markdown
+    attributes:
+      value: "G21｜GDELT｜Mercy  review : Schlocky sci - fi flick offers no mercy for the viewer"
+  - type: dropdown
+    id: "g21"
+    attributes:
+      label: "G21：中心話題を1つ選択"
+      options:
+        - "science_technology_ai｜科学・技術・AI"
+        - "business_economy｜経済・ビジネス"
+        - "politics_election｜政治・選挙"
+        - "law_crime｜法律・犯罪"
+        - "conflict_international｜国際紛争・外交"
+        - "disaster_accident｜災害・事故"
+        - "culture_sports｜文化・スポーツ"
+        - "other｜その他・判定不能"
+    validations:
+      required: true
+  - type: markdown
+    attributes:
+      value: "G22｜GDELT｜Lewis - Palmer D - 38 breaks ground on new home - school center"
+  - type: dropdown
+    id: "g22"
+    attributes:
+      label: "G22：中心話題を1つ選択"
+      options:
+        - "science_technology_ai｜科学・技術・AI"
+        - "business_economy｜経済・ビジネス"
+        - "politics_election｜政治・選挙"
+        - "law_crime｜法律・犯罪"
+        - "conflict_international｜国際紛争・外交"
+        - "disaster_accident｜災害・事故"
+        - "culture_sports｜文化・スポーツ"
+        - "other｜その他・判定不能"
+    validations:
+      required: true
+  - type: markdown
+    attributes:
+      value: "G23｜GDELT｜Never thought a meet would not pay : Grand Slam Track bankruptcy takes a toll on struggling runners"
+  - type: dropdown
+    id: "g23"
+    attributes:
+      label: "G23：中心話題を1つ選択"
+      options:
+        - "science_technology_ai｜科学・技術・AI"
+        - "business_economy｜経済・ビジネス"
+        - "politics_election｜政治・選挙"
+        - "law_crime｜法律・犯罪"
+        - "conflict_international｜国際紛争・外交"
+        - "disaster_accident｜災害・事故"
+        - "culture_sports｜文化・スポーツ"
+        - "other｜その他・判定不能"
+    validations:
+      required: true
+  - type: markdown
+    attributes:
+      value: "G24｜GDELT｜Sec . Rubio Talks Turkmenistan with FM Meredov"
+  - type: dropdown
+    id: "g24"
+    attributes:
+      label: "G24：中心話題を1つ選択"
+      options:
+        - "science_technology_ai｜科学・技術・AI"
+        - "business_economy｜経済・ビジネス"
+        - "politics_election｜政治・選挙"
+        - "law_crime｜法律・犯罪"
+        - "conflict_international｜国際紛争・外交"
+        - "disaster_accident｜災害・事故"
+        - "culture_sports｜文化・スポーツ"
+        - "other｜その他・判定不能"
+    validations:
+      required: true
