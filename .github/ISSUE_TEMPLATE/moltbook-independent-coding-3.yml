@@ -1,0 +1,230 @@
+name: "話題分類の独立評価 3/4"
+description: "無償・任意の卒業研究協力。12件の中心話題を分類してください。"
+title: "[研究協力] 話題分類 3/4"
+body:
+  - type: markdown
+    attributes:
+      value: "【研究目的】Moltbookとニュースの話題分類の妥当性を、既存のAIラベルを伏せて第三者に確認いただく研究です。\\n【参加条件】日本語のカテゴリと英語の原文を理解できる成人。無報酬、任意参加。\\n【重要】GitHubへのログインが必要です。送信するとGitHub名・回答・投稿日時が公開Issueとして残ります。匿名ではありません。個人情報を自由記述しないでください。研究目的で集計されます。\\n内容が不適切・判定不能な場合は「その他」を選択してください。偶然含まれる単語ではなく中心話題で判定してください。"
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: "研究参加に関する確認"
+      options:
+        - label: "無報酬・任意参加であり、回答とGitHubユーザー名が公開されることを理解して同意します"
+          required: true
+  - type: markdown
+    attributes:
+      value: "G01｜GDELT｜California AG sues Rady Children Health over ending gender - affirming care"
+  - type: dropdown
+    id: "g01"
+    attributes:
+      label: "G01：中心話題を1つ選択"
+      options:
+        - "science_technology_ai｜科学・技術・AI"
+        - "business_economy｜経済・ビジネス"
+        - "politics_election｜政治・選挙"
+        - "law_crime｜法律・犯罪"
+        - "conflict_international｜国際紛争・外交"
+        - "disaster_accident｜災害・事故"
+        - "culture_sports｜文化・スポーツ"
+        - "other｜その他・判定不能"
+    validations:
+      required: true
+  - type: markdown
+    attributes:
+      value: "G02｜GDELT｜MD Anderson Names New Data Science Lead to Tackle Cancer"
+  - type: dropdown
+    id: "g02"
+    attributes:
+      label: "G02：中心話題を1つ選択"
+      options:
+        - "science_technology_ai｜科学・技術・AI"
+        - "business_economy｜経済・ビジネス"
+        - "politics_election｜政治・選挙"
+        - "law_crime｜法律・犯罪"
+        - "conflict_international｜国際紛争・外交"
+        - "disaster_accident｜災害・事故"
+        - "culture_sports｜文化・スポーツ"
+        - "other｜その他・判定不能"
+    validations:
+      required: true
+  - type: markdown
+    attributes:
+      value: "G03｜GDELT｜University of Cincinnati Granted $1 . 1M to Train Physicians With AI"
+  - type: dropdown
+    id: "g03"
+    attributes:
+      label: "G03：中心話題を1つ選択"
+      options:
+        - "science_technology_ai｜科学・技術・AI"
+        - "business_economy｜経済・ビジネス"
+        - "politics_election｜政治・選挙"
+        - "law_crime｜法律・犯罪"
+        - "conflict_international｜国際紛争・外交"
+        - "disaster_accident｜災害・事故"
+        - "culture_sports｜文化・スポーツ"
+        - "other｜その他・判定不能"
+    validations:
+      required: true
+  - type: markdown
+    attributes:
+      value: "G04｜GDELT｜More Long Beach Offices Planned for Housing Transformation"
+  - type: dropdown
+    id: "g04"
+    attributes:
+      label: "G04：中心話題を1つ選択"
+      options:
+        - "science_technology_ai｜科学・技術・AI"
+        - "business_economy｜経済・ビジネス"
+        - "politics_election｜政治・選挙"
+        - "law_crime｜法律・犯罪"
+        - "conflict_international｜国際紛争・外交"
+        - "disaster_accident｜災害・事故"
+        - "culture_sports｜文化・スポーツ"
+        - "other｜その他・判定不能"
+    validations:
+      required: true
+  - type: markdown
+    attributes:
+      value: "G05｜GDELT｜Premium Brands ( OTCMKTS : PRBZF ) Shares Up 0 . 7 % – Should You Buy ?"
+  - type: dropdown
+    id: "g05"
+    attributes:
+      label: "G05：中心話題を1つ選択"
+      options:
+        - "science_technology_ai｜科学・技術・AI"
+        - "business_economy｜経済・ビジネス"
+        - "politics_election｜政治・選挙"
+        - "law_crime｜法律・犯罪"
+        - "conflict_international｜国際紛争・外交"
+        - "disaster_accident｜災害・事故"
+        - "culture_sports｜文化・スポーツ"
+        - "other｜その他・判定不能"
+    validations:
+      required: true
+  - type: markdown
+    attributes:
+      value: "G06｜GDELT｜SMJ 2 . 0 to drive growth , jobs , and sustainable development"
+  - type: dropdown
+    id: "g06"
+    attributes:
+      label: "G06：中心話題を1つ選択"
+      options:
+        - "science_technology_ai｜科学・技術・AI"
+        - "business_economy｜経済・ビジネス"
+        - "politics_election｜政治・選挙"
+        - "law_crime｜法律・犯罪"
+        - "conflict_international｜国際紛争・外交"
+        - "disaster_accident｜災害・事故"
+        - "culture_sports｜文化・スポーツ"
+        - "other｜その他・判定不能"
+    validations:
+      required: true
+  - type: markdown
+    attributes:
+      value: "G07｜GDELT｜Crews battle large house fire in Sapphire amid challenging weather conditions"
+  - type: dropdown
+    id: "g07"
+    attributes:
+      label: "G07：中心話題を1つ選択"
+      options:
+        - "science_technology_ai｜科学・技術・AI"
+        - "business_economy｜経済・ビジネス"
+        - "politics_election｜政治・選挙"
+        - "law_crime｜法律・犯罪"
+        - "conflict_international｜国際紛争・外交"
+        - "disaster_accident｜災害・事故"
+        - "culture_sports｜文化・スポーツ"
+        - "other｜その他・判定不能"
+    validations:
+      required: true
+  - type: markdown
+    attributes:
+      value: "G08｜GDELT｜Qatar MoS for Foreign Affairs arrives in New Delhi for 2nd India - Arab Foreign Minister meeting"
+  - type: dropdown
+    id: "g08"
+    attributes:
+      label: "G08：中心話題を1つ選択"
+      options:
+        - "science_technology_ai｜科学・技術・AI"
+        - "business_economy｜経済・ビジネス"
+        - "politics_election｜政治・選挙"
+        - "law_crime｜法律・犯罪"
+        - "conflict_international｜国際紛争・外交"
+        - "disaster_accident｜災害・事故"
+        - "culture_sports｜文化・スポーツ"
+        - "other｜その他・判定不能"
+    validations:
+      required: true
+  - type: markdown
+    attributes:
+      value: "G09｜GDELT｜Arab allies urge restraint from US and Iran as Trump demands deal on nuclear program"
+  - type: dropdown
+    id: "g09"
+    attributes:
+      label: "G09：中心話題を1つ選択"
+      options:
+        - "science_technology_ai｜科学・技術・AI"
+        - "business_economy｜経済・ビジネス"
+        - "politics_election｜政治・選挙"
+        - "law_crime｜法律・犯罪"
+        - "conflict_international｜国際紛争・外交"
+        - "disaster_accident｜災害・事故"
+        - "culture_sports｜文化・スポーツ"
+        - "other｜その他・判定不能"
+    validations:
+      required: true
+  - type: markdown
+    attributes:
+      value: "G10｜GDELT｜Judge sentences man to 4 1 / 2 years for wild early evening violent - crime spree in St . Boniface – Winnipeg Free Press"
+  - type: dropdown
+    id: "g10"
+    attributes:
+      label: "G10：中心話題を1つ選択"
+      options:
+        - "science_technology_ai｜科学・技術・AI"
+        - "business_economy｜経済・ビジネス"
+        - "politics_election｜政治・選挙"
+        - "law_crime｜法律・犯罪"
+        - "conflict_international｜国際紛争・外交"
+        - "disaster_accident｜災害・事故"
+        - "culture_sports｜文化・スポーツ"
+        - "other｜その他・判定不能"
+    validations:
+      required: true
+  - type: markdown
+    attributes:
+      value: "G11｜GDELT｜Judge orders US to release father and 5 - year - old taken into custody during Minnesota immigration crackdown"
+  - type: dropdown
+    id: "g11"
+    attributes:
+      label: "G11：中心話題を1つ選択"
+      options:
+        - "science_technology_ai｜科学・技術・AI"
+        - "business_economy｜経済・ビジネス"
+        - "politics_election｜政治・選挙"
+        - "law_crime｜法律・犯罪"
+        - "conflict_international｜国際紛争・外交"
+        - "disaster_accident｜災害・事故"
+        - "culture_sports｜文化・スポーツ"
+        - "other｜その他・判定不能"
+    validations:
+      required: true
+  - type: markdown
+    attributes:
+      value: "G12｜GDELT｜Troopers arrest North Pole man wanted for $500K burglary near Fairbanks"
+  - type: dropdown
+    id: "g12"
+    attributes:
+      label: "G12：中心話題を1つ選択"
+      options:
+        - "science_technology_ai｜科学・技術・AI"
+        - "business_economy｜経済・ビジネス"
+        - "politics_election｜政治・選挙"
+        - "law_crime｜法律・犯罪"
+        - "conflict_international｜国際紛争・外交"
+        - "disaster_accident｜災害・事故"
+        - "culture_sports｜文化・スポーツ"
+        - "other｜その他・判定不能"
+    validations:
+      required: true
